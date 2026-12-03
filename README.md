@@ -24,3 +24,9 @@ Probabilidad e impacto se valoran de 1 a 3. Su producto orienta el orden de revi
 
 - [MAGERIT v3, Libro I: Método](https://administracionelectronica.gob.es/ctt/magerit/descargas).
 - [INCIBE, Glosario de términos de ciberseguridad](https://www.incibe.es/sites/default/files/contenidos/guias/doc/guia_glosario_ciberseguridad_2021.pdf).
+
+
+## Prácticas complementarias
+
+- [Integridad de archivos con SHA-256](practica-integridad/) · compara una copia local con una huella de referencia. Incluye una utilidad de terminal y pruebas con datos sintéticos.
+- [Ensayo de restauración en SQLite](https://gitlab.com/javieralvarezcid/backup-sqlite) · comprueba qué recupera una copia al simular un borrado.
