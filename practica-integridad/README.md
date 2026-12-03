@@ -20,3 +20,20 @@ El archivo del ejemplo contiene tres bytes sintéticos. La salida estándar cont
 La coincidencia permite contrastar los bytes con una referencia fiable. La procedencia, la autenticación y la custodia requieren registros adicionales. La detección de cambios durante la lectura compara metadatos y sirve como comprobación complementaria.
 
 Licencia del código: [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0).
+
+
+## Comprobar una carpeta completa
+
+Prepara dos carpetas de ejemplo y guarda el manifiesto fuera de ellas.
+
+```sh
+mkdir -p ejemplo/origen ejemplo/copia
+printf abc > ejemplo/origen/nota.txt
+cp ejemplo/origen/nota.txt ejemplo/copia/nota.txt
+python3 manifiesto.py generar ejemplo/origen > ejemplo/manifiesto.json
+python3 manifiesto.py verificar ejemplo/copia ejemplo/manifiesto.json
+```
+
+La última orden imprime un informe JSON con el número de coincidencias y las listas de archivos **modificados**, **ausentes** y **añadidos**. Prueba a cambiar un archivo de la copia y vuelve a verificarlo. Los códigos de salida son 0 si coincide, 1 si hay diferencias y 2 ante un error de formato o lectura.
+
+El manifiesto compara rutas relativas y contenidos, y omite los directorios vacíos. Los enlaces simbólicos, puntos de reanálisis y archivos especiales se rechazan. Trabaja sobre carpetas estables y conserva la referencia en un lugar protegido por separado.
