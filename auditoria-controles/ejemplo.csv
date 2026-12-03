@@ -1,0 +1,4 @@
+id,activo,control,probabilidad,impacto,estado,evidencia,responsable,accion
+C01,Agenda ficticia,Restauración verificada,3,3,no_conforme,EV-FICT-01,Operaciones,Ensayar una restauración y registrar el resultado
+C02,Equipo de aula,Bloqueo por inactividad,2,2,pendiente,,Soporte,Verificar el bloqueo con un equipo de laboratorio
+C03,Cuenta de prueba,Segundo factor activo,1,2,conforme,EV-FICT-03,Soporte,
