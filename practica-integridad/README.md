@@ -11,6 +11,12 @@ python3 -m unittest -v
 
 El archivo del ejemplo contiene tres bytes sintéticos. La salida estándar contiene la huella y la salida de diagnóstico indica si coincide. Códigos: 0 para éxito o coincidencia, 1 para discrepancia y 2 para error de uso o lectura.
 
+## Herramientas, alcance y descarga
+
+Detecta si cambian los bytes de una copia e identifica diferencias entre carpetas. Necesita una huella de referencia fiable. La procedencia y la cadena de custodia se documentan aparte.
+
+[Descarga el código en ZIP](https://github.com/javieralvarezcid/fundamentos-ciberseguridad/archive/refs/heads/main.zip) e instala [Python](https://www.python.org/downloads/) 3.11 o posterior. Descomprime el ZIP, abre una terminal en `practica-integridad` y ejecuta `python3 -m unittest -v`. Consulta [el archivo principal](integridad.py).
+
 ## Uso en un flujo forense
 
 1. Trabaja sobre una copia estable adquirida siguiendo el procedimiento del caso.
