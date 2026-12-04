@@ -19,6 +19,7 @@ def validate_path(name):
         raise ValueError(f"Ruta relativa no válida: {name!r}")
 
 
+# Cada entrada vincula una ruta relativa con la huella de su contenido. Tratamos los enlaces y los archivos especiales como casos que requieren otro procedimiento.
 def scan(root):
     root = root.resolve(strict=True)
     if not root.is_dir():
@@ -66,6 +67,7 @@ def read_manifest(document):
     return expected
 
 
+# Primero comparamos nombres para detectar altas y bajas. Después comparamos las huellas de las rutas presentes en ambas listas.
 def compare(expected, actual):
     common = expected.keys() & actual.keys()
     modified = sorted(name for name in common if expected[name] != actual[name])
