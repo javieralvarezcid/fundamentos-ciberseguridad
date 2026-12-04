@@ -2,6 +2,12 @@
 
 Recorrido de Javier Álvarez Cid por los cuatro retos del Máster Universitario en Ciberseguridad y Privacidad. La utilidad de esta página es una demostración independiente con expedientes ficticios.
 
+## Herramientas, alcance y descarga
+
+Me permite comprobar si una política concede y deniega permisos tal como espero. El JSON simula el contexto. Una aplicación real obtiene identidad y expediente de fuentes controladas por el servidor.
+
+[Descarga el código en ZIP](https://github.com/javieralvarezcid/fundamentos-ciberseguridad/archive/refs/heads/main.zip) e instala [Python](https://www.python.org/downloads/). Descomprime el ZIP, abre una terminal en `seguridad-software` y ejecuta `python3 autorizacion.py --probar`. Consulta [el archivo principal](autorizacion.py).
+
 ## Los cuatro retos
 
 | Reto | Trabajo realizado |
