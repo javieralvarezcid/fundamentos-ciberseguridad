@@ -20,12 +20,6 @@ Probabilidad e impacto se valoran de 1 a 3. Su producto orienta el orden de revi
 
 **Pregunta para el aula.** Si una persona no dispone de teléfono compatible, ¿qué segundo factor elegirías para que pueda incorporarse sin perder protección?
 
-## Fuentes
-
-- [MAGERIT v3, Libro I: Método](https://administracionelectronica.gob.es/ctt/magerit/descargas).
-- [INCIBE, Glosario de términos de ciberseguridad](https://www.incibe.es/sites/default/files/contenidos/guias/doc/guia_glosario_ciberseguridad_2021.pdf).
-
-
 ## Prácticas complementarias
 
 - [Integridad de archivos con SHA-256](practica-integridad/) · compara una copia local con una huella de referencia. Incluye una utilidad de terminal y pruebas con datos sintéticos.
