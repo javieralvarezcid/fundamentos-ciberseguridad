@@ -1,6 +1,6 @@
 # Evaluación de riesgos en una entidad socioeducativa
 
-Caso ficticio inspirado en el Reto 1 de Fundamentos de Ciberseguridad (M1.870, UOC). Una asociación ofrece apoyo escolar y orientación digital. Cuatro profesionales usan una agenda en la nube y equipos compartidos. El alcance comprende las cuentas del personal, la agenda y sus copias.
+Caso ficticio inspirado en la primera práctica de Fundamentos de Ciberseguridad de la UOC. Una asociación ofrece apoyo escolar y orientación digital. Cuatro profesionales usan una agenda en la nube y equipos compartidos. El alcance comprende las cuentas del personal, la agenda y sus copias.
 
 ## Registro de riesgos
 
@@ -28,7 +28,7 @@ Probabilidad e impacto se valoran de 1 a 3. Su producto orienta el orden de revi
 
 ## Los cuatro retos de Fundamentos de Ciberseguridad
 
-Recorrido personal por Fundamentos de Ciberseguridad (M1.870) del Máster Universitario de Ciberseguridad y Privacidad de la UOC. Las demostraciones públicas utilizan escenarios y datos sintéticos.
+Recorrido personal por Fundamentos de Ciberseguridad del Máster Universitario de Ciberseguridad y Privacidad de la UOC. Las demostraciones públicas utilizan escenarios y datos sintéticos.
 
 | Reto | Qué trabajé | Cómo explorarlo en el portfolio |
 | --- | --- | --- |
