@@ -22,7 +22,7 @@ Probabilidad e impacto se valoran de 1 a 3. Su producto orienta el orden de revi
 2. Probar una restauración. Si se pierde más de una jornada de citas, aumentar la frecuencia de copia y repetir la prueba.
 3. Reevaluar tras verificar las medidas. En el primer caso, si la probabilidad baja de 3 a 1 y el impacto sigue en 3, el riesgo residual sería 3.
 
-**Pregunta para el aula.** Si una persona no dispone de teléfono compatible, ¿qué segundo factor elegirías para que pueda incorporarse sin perder protección?
+**Pregunta de revisión.** Si una persona no dispone de teléfono compatible, ¿qué segundo factor elegirías para que pueda incorporarse sin perder protección?
 
 ## Prácticas complementarias
 
