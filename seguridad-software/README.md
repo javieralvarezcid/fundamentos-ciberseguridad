@@ -1,4 +1,4 @@
-# Seguridad del software · UOC (M1.874)
+# Seguridad del software · UOC
 
 Recorrido de Javier Álvarez Cid por los cuatro retos del Máster Universitario en Ciberseguridad y Privacidad. La utilidad de esta página es una demostración independiente con expedientes ficticios.
 
