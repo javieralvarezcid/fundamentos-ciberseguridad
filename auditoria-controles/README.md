@@ -2,6 +2,12 @@
 
 Herramienta en Python para validar un registro de controles defensivos y producir un informe JSON con acciones pendientes. La práctica toma del trabajo final de máster la secuencia de delimitar el alcance, revisar controles y evidencias, valorar los riesgos y formular recomendaciones. El ejemplo utiliza una agenda y equipos de aula ficticios, con identificadores de evidencia inventados.
 
+## Herramientas, alcance y descarga
+
+Valida el registro y ordena las actuaciones pendientes. La escala es didáctica. A mí me corresponde valorar el impacto y revisar las evidencias.
+
+[Descarga el código en ZIP](https://github.com/javieralvarezcid/fundamentos-ciberseguridad/archive/refs/heads/main.zip) e instala [Python](https://www.python.org/downloads/). Descomprime el ZIP, abre una terminal en `auditoria-controles` y ejecuta `python3 auditoria.py ejemplo.csv`. Consulta [el archivo principal](auditoria.py).
+
 ## Ejecutar
 
 ```sh
