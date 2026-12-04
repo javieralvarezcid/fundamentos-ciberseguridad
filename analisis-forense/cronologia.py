@@ -21,6 +21,7 @@ MARCA = re.compile(
 )
 
 
+# Exigimos un desplazamiento explícito para que la comparación no dependa de la zona local del ordenador.
 def a_utc(marca):
     if not MARCA.fullmatch(marca):
         raise ValueError("fecha ISO con segundos y zona explícita requerida")
@@ -74,6 +75,7 @@ def construir(rutas):
         fuentes[nombre] = {"sha256": hashlib.sha256(contenido).hexdigest(),
                            "eventos": len(registros)}
         eventos.extend(registros)
+    # El archivo y la línea desempatan para obtener un informe reproducible. Ese orden no establece causalidad.
     eventos.sort(key=lambda e: (e["utc"], e["fuente"], e["linea"]))
     return {"fuentes": dict(sorted(fuentes.items())), "eventos": eventos}
 
