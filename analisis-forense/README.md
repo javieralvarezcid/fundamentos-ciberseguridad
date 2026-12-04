@@ -2,6 +2,12 @@
 
 Recorrido de Javier Álvarez Cid por tres prácticas del Máster Universitario en Ciberseguridad y Privacidad. La utilidad de este repositorio se acompaña de un ejemplo creado con datos ficticios.
 
+## Herramientas, alcance y descarga
+
+Con Autopsy reviso artefactos de una imagen. Con Python ordeno CSV en UTC y puedo volver a la fuente. Requiere CSV normalizados. Desfases, coincidencias y causas requieren evidencia adicional.
+
+[Descarga el código en ZIP](https://github.com/javieralvarezcid/fundamentos-ciberseguridad/archive/refs/heads/main.zip) e instala [Python](https://www.python.org/downloads/). Descomprime el ZIP, abre una terminal en `analisis-forense` y ejecuta `python3 cronologia.py --probar`. Consulta [el archivo principal](cronologia.py) y [Autopsy](https://www.autopsy.com/download/) para abrir imágenes forenses.
+
 ## Las tres prácticas
 
 | Práctica | Trabajo realizado |
