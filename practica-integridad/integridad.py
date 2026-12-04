@@ -10,6 +10,7 @@ import sys
 from pathlib import Path
 
 
+# Leemos por bloques para no cargar el archivo entero en memoria. Comparamos metadatos antes y después para detectar cambios durante la lectura.
 def sha256_file(path: Path) -> str:
     if not path.is_file():
         raise ValueError("Se necesita un archivo regular accesible.")
