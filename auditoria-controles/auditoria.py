@@ -11,6 +11,7 @@ FIELDS = ("id", "activo", "control", "probabilidad", "impacto", "estado",
 STATES = {"pendiente", "conforme", "no_conforme"}
 
 
+# Validamos los datos del registro antes de usar las puntuaciones. El estado decide si se necesita una actuación o una comprobación pendiente.
 def evaluate(stream):
     reader = csv.DictReader(stream)
     if reader.fieldnames != list(FIELDS):
