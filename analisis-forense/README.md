@@ -1,10 +1,10 @@
-# Análisis Forense Informático · UOC (M1.771)
+# Análisis Forense Informático · UOC
 
 Recorrido de Javier Álvarez Cid por tres prácticas del Máster Universitario en Ciberseguridad y Privacidad. La utilidad de este repositorio se acompaña de un ejemplo creado con datos ficticios.
 
-## Las tres PEC
+## Las tres prácticas
 
-| PEC | Trabajo realizado |
+| Práctica | Trabajo realizado |
 | --- | --- |
 | **1. Fundamentos y custodia** | Examiné el papel de la cadena de custodia, las huellas y los metadatos. Distinguí evidencias de disco, memoria y otros datos volátiles dentro de una investigación. |
 | **2. Adquisición y análisis** | Documenté la adquisición y verificación de evidencias y examiné artefactos de memoria, archivos y capturas de tráfico del entorno de prácticas. |
