@@ -2,6 +2,10 @@
 
 Caso ficticio inspirado en la primera práctica de Fundamentos de Ciberseguridad de la UOC. Una asociación ofrece apoyo escolar y orientación digital. Cuatro profesionales usan una agenda en la nube y equipos compartidos. El alcance comprende las cuentas del personal, la agenda y sus copias.
 
+[Cuaderno de ciberseguridad](https://javieralvarezcid.github.io/cuaderno-ciberseguridad.html#fundamentos) · [Descargar casos y código en ZIP](https://github.com/javieralvarezcid/fundamentos-ciberseguridad/archive/refs/heads/main.zip)
+
+[MITRE ATT&CK](https://attack.mitre.org/) me ayuda a describir comportamientos con un vocabulario común. [iptables](https://netfilter.org/projects/iptables/) filtra comunicaciones y [Snort](https://www.snort.org/downloads) señala patrones. Para verificar un control, necesito contrastar las alertas con la política y los registros. Lee el registro de riesgos directamente en el navegador.
+
 ## Registro de riesgos
 
 Probabilidad e impacto se valoran de 1 a 3. Su producto orienta el orden de revisión: 1–2 bajo, 3–4 medio y 6–9 alto. La escala es didáctica.
