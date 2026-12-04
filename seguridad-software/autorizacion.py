@@ -27,6 +27,7 @@ def identificador(valor, nombre):
         raise ValueError(f"{nombre} debe ser un identificador en minúsculas")
 
 
+# La entrada simula datos de la sesión y del expediente. Tras validar el formato, solo se permite una acción cuando cumple las condiciones definidas.
 def evaluar(solicitud):
     """Devuelve (permitido, motivo). Lanza ValueError si el formato es inválido."""
     objeto(solicitud, ("usuario", "expediente", "accion"), "solicitud")
@@ -45,6 +46,7 @@ def evaluar(solicitud):
 
     if not usuario["activo"]:
         return False, "cuenta_inactiva"
+    # El equipo delimita el alcance de la lectura y de la edición, incluso si el rol del usuario es editor.
     if usuario["equipo"] != expediente["equipo"]:
         return False, "equipo_distinto"
     if usuario["rol"] not in ("lector", "editor"):
